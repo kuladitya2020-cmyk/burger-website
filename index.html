@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CRUST. Four layers of craft: butter-toasted brioche, cold-snap greens, 195°C seared veggie patty with melted cheddar, and warm sesame crown.">
+  <meta name="theme-color" content="#F4EFE6">
+  <title>CRUST. | Built to Crush</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a href="#craft" class="skip-link visually-hidden">Skip to content</a>
+
+  <!-- Translucent Blurred 60px Top Navbar -->
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#craft" class="brand-logo" aria-label="CRUST. home">CRUST.</a>
+
+      <ul class="nav-links" role="list">
+        <li class="nav-link-mobile-keep"><a href="#ingredients" class="nav-link">Ingredients</a></li>
+        <li class="nav-link-desktop"><a href="#craft" class="nav-link">Craft</a></li>
+        <li class="nav-link-desktop"><a href="#nutrition" class="nav-link">Nutrition</a></li>
+        <li class="nav-link-desktop"><button type="button" class="nav-link nav-link-btn" data-open-locations aria-haspopup="dialog">Locations</button></li>
+      </ul>
+
+      <button type="button" class="btn-pill btn-pill-dark nav-cta" data-open-order aria-haspopup="dialog">
+        Build Yours
+      </button>
+    </nav>
+  </header>
+
+  <!-- Fixed Right-Edge Vertical Progress Dots -->
+  <nav class="progress-rail" id="progress-rail" aria-label="Chapter progress">
+    <button type="button" class="progress-dot" data-section="0" aria-label="Chapter 01: Golden Base" aria-current="step">
+      <span class="dot-visual" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="progress-dot" data-section="1" aria-label="Chapter 02: Cold Snap">
+      <span class="dot-visual" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="progress-dot" data-section="2" aria-label="Chapter 03: Seared and Melted">
+      <span class="dot-visual" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="progress-dot" data-section="3" aria-label="Chapter 04: Built to Crush">
+      <span class="dot-visual" aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <!-- Fixed Minimal Bottom-Left Layer HUD -->
+  <aside class="layer-hud" id="layer-hud" aria-label="Active burger layer">
+    <span class="hud-indicator" aria-hidden="true"></span>
+    <span class="hud-track">
+      <span class="hud-text" id="hud-text" aria-live="polite">01 / 04 — TOASTED BASE</span>
+    </span>
+  </aside>
+
+  <!-- Pinned Central Burger Stage (Strictly Assembled Across Sections 1-4) -->
+  <div class="burger-viewport" aria-hidden="true">
+    <div class="burger-tilt-wrap" id="burger-tilt-wrap">
+      <div class="burger-stage" id="burger-stage" data-chapter="0">
+        <div class="burger-stack" id="burger-stack">
+          <div class="base-ring" id="base-ring"></div>
+          <div class="burger-shadow" id="burger-shadow"></div>
+
+          <div class="burger-impact" id="burger-impact">
+            <img
+              src="./images/bottom-bun.png"
+              alt=""
+              width="768"
+              height="1024"
+              class="burger-layer layer-bottom-bun is-landed"
+              id="layer-bottom-bun"
+              decoding="async"
+              fetchpriority="high"
+            >
+            <img
+              src="./images/lettuce.png"
+              alt=""
+              width="768"
+              height="1024"
+              class="burger-layer layer-lettuce"
+              id="layer-lettuce"
+              decoding="async"
+              fetchpriority="high"
+            >
+            <img
+              src="./images/patty.png"
+              alt=""
+              width="768"
+              height="1024"
+              class="burger-layer layer-patty"
+              id="layer-patty"
+              decoding="async"
+              fetchpriority="high"
+            >
+            <img
+              src="./images/top-bun.png"
+              alt=""
+              width="768"
+              height="1024"
+              class="burger-layer layer-top-bun"
+              id="layer-top-bun"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="story-main">
+    <!-- Section 1: Warm Sand (#F4EFE6) -->
+    <section id="craft" class="story-section section-base" data-theme="light" data-index="0" aria-labelledby="heading-base">
+      <div class="section-grid">
+        <div class="col-left">
+          <p class="chapter-eyebrow">CHAPTER 01</p>
+          <h1 id="heading-base" class="display-headline reveal-mask is-visible">
+            <span class="reveal-line">GOLDEN</span>
+            <span class="reveal-line">BASE.</span>
+          </h1>
+          <p class="section-subtext section-subtext-dark">
+            Butter-toasted brioche, griddled to hold the heat.
+          </p>
+        </div>
+        <div class="col-center" aria-hidden="true"></div>
+        <div class="col-right" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Deep Olive (#18291B) -->
+    <section id="ingredients" class="story-section section-lettuce" data-theme="dark" data-index="1" aria-labelledby="heading-lettuce">
+      <div class="section-grid">
+        <div class="col-left">
+          <p class="chapter-eyebrow chapter-eyebrow-light">CHAPTER 02</p>
+          <h2 id="heading-lettuce" class="display-headline reveal-mask">
+            <span class="reveal-line">COLD</span>
+            <span class="reveal-line">SNAP.</span>
+          </h2>
+          <p class="section-subtext section-subtext-light">
+            Chilled hand-torn greens for contrast against the sear.
+          </p>
+        </div>
+        <div class="col-center" aria-hidden="true"></div>
+        <div class="col-right" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Matte Obsidian (#111111) — Clean 100vh Snappy Sequence -->
+    <section id="sear" class="story-section section-patty" data-theme="dark" data-index="2" aria-labelledby="heading-patty">
+      <div class="section-grid section-grid-split">
+        <h2 id="heading-patty" class="split-headline">
+          <span class="split-side split-side-left">
+            <span class="split-word split-word-left" id="word-seared">SEARED</span>
+            <span class="split-line split-line-left" id="line-left" aria-hidden="true"></span>
+          </span>
+          <span class="split-spacer" aria-hidden="true"></span>
+          <span class="split-side split-side-right">
+            <span class="split-line split-line-right" id="line-right" aria-hidden="true"></span>
+            <span class="split-word split-word-right" id="word-melted">MELTED</span>
+          </span>
+        </h2>
+      </div>
+    </section>
+
+    <!-- Section 4: Warm Sand (#F4EFE6) — Strictly Assembled Burger -->
+    <section id="nutrition" class="story-section section-complete" data-theme="light" data-index="3" aria-labelledby="heading-complete">
+      <div class="section-grid section-grid-complete">
+        <div class="col-left">
+          <p class="chapter-eyebrow">THE FINISHED BUILD</p>
+          <h2 id="heading-complete" class="display-headline reveal-mask">
+            <span class="reveal-line">BUILT TO</span>
+            <span class="reveal-line">CRUSH.</span>
+          </h2>
+          <button type="button" class="btn-pill btn-pill-dark section-cta" data-open-order aria-haspopup="dialog">
+            Order now
+          </button>
+        </div>
+
+        <div class="col-center" aria-hidden="true"></div>
+
+        <div class="col-right col-right-specs">
+          <p class="craft-specs">4 Layers &middot; 195&deg;C Sear &middot; Made Fresh</p>
+          <p class="section-subtext section-subtext-dark">
+            540 kcal &middot; 26g plant protein &middot; House sesame brioche, aged sharp cheddar, seared heirloom patty.
+          </p>
+          <button type="button" class="btn-pill btn-pill-outline section-cta" data-open-menu aria-haspopup="dialog">
+            View menu
+          </button>
+        </div>
+      </div>
+
+      <!-- Single Clean Trigger Underneath Assembled Burger -->
+      <div class="inspect-trigger-wrap">
+        <button type="button" class="btn-pill btn-pill-outline inspect-trigger-btn" id="btn-inspect" aria-haspopup="dialog">
+          Inspect Layers &#8599;
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dedicated Full-Screen Dark Charcoal (#111111) Exploded Inspection View -->
+  <dialog id="inspect-dialog" class="inspect-dialog" closedby="any" aria-labelledby="inspect-dialog-title">
+    <div class="inspect-canvas">
+      <h2 id="inspect-dialog-title" class="visually-hidden">Inspect Burger Layers</h2>
+
+      <div class="inspect-stage" id="inspect-stage">
+        <div class="inspect-shadow" aria-hidden="true"></div>
+
+        <figure class="inspect-burger" aria-label="Exploded view of the four CRUST. burger layers">
+          <img
+            src="./images/bottom-bun.png"
+            alt="Toasted buttered brioche base"
+            width="768"
+            height="1024"
+            class="inspect-layer inspect-bottom-bun"
+            decoding="async"
+          >
+          <img
+            src="./images/lettuce.png"
+            alt="Cold crisp green leaf lettuce"
+            width="768"
+            height="1024"
+            class="inspect-layer inspect-lettuce"
+            decoding="async"
+          >
+          <img
+            src="./images/patty.png"
+            alt="195 degree seared veggie patty topped with melted cheddar"
+            width="768"
+            height="1024"
+            class="inspect-layer inspect-patty"
+            decoding="async"
+          >
+          <img
+            src="./images/top-bun.png"
+            alt="Golden toasted sesame brioche crown"
+            width="768"
+            height="1024"
+            class="inspect-layer inspect-top-bun"
+            decoding="async"
+          >
+        </figure>
+
+        <ul class="inspect-callouts" role="list" aria-label="Layer specifications">
+          <li class="ins-callout ins-right ins-top-bun">
+            <span class="ins-dot" aria-hidden="true"></span>
+            <span class="ins-line" aria-hidden="true"></span>
+            <span class="ins-label">SESAME CROWN</span>
+          </li>
+          <li class="ins-callout ins-left ins-patty">
+            <span class="ins-label">195&deg;C SEAR + CHEDDAR</span>
+            <span class="ins-line" aria-hidden="true"></span>
+            <span class="ins-dot" aria-hidden="true"></span>
+          </li>
+          <li class="ins-callout ins-right ins-lettuce">
+            <span class="ins-dot" aria-hidden="true"></span>
+            <span class="ins-line" aria-hidden="true"></span>
+            <span class="ins-label">COLD CRISP GREENS</span>
+          </li>
+          <li class="ins-callout ins-left ins-bottom-bun">
+            <span class="ins-label">TOASTED BASE</span>
+            <span class="ins-line" aria-hidden="true"></span>
+            <span class="ins-dot" aria-hidden="true"></span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="inspect-footer">
+        <button type="button" class="btn-pill btn-pill-light" id="btn-inspect-back" autofocus>
+          &#8592; Back
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Menu Modal -->
+  <dialog id="menu-dialog" class="editorial-dialog" closedby="any" aria-labelledby="menu-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="menu-dialog-title" class="dialog-title">The CRUST. Menu</h2>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Close menu dialog">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <p class="dialog-summary">
+        Seared at 195&deg;C on flat-top steel and stacked fresh to order. Choose a build to customize.
+      </p>
+      <ul class="menu-list" role="list">
+        <li class="menu-item">
+          <div class="menu-item-info">
+            <span class="menu-item-name">The Signature Crust</span>
+            <span class="menu-item-desc">Single 195&deg;C seared veggie patty, aged cheddar, cold-snap greens, toasted sesame brioche.</span>
+          </div>
+          <div class="menu-item-action">
+            <span class="menu-item-price">$14</span>
+            <button
+              type="button"
+              class="btn-pill btn-pill-dark btn-sm"
+              data-select-item="The Signature Crust"
+              data-item-price="14"
+              data-item-summary="Single 195°C seared veggie patty, aged cheddar, cold-snap greens, and toasted sesame brioche."
+            >Select</button>
+          </div>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-info">
+            <span class="menu-item-name">The Double Sear</span>
+            <span class="menu-item-desc">Two crisp-edged veggie patties, double melted cheddar, chilled leaf greens, buttered brioche.</span>
+          </div>
+          <div class="menu-item-action">
+            <span class="menu-item-price">$18</span>
+            <button
+              type="button"
+              class="btn-pill btn-pill-dark btn-sm"
+              data-select-item="The Double Sear"
+              data-item-price="18"
+              data-item-summary="Two crisp-edged 195°C seared veggie patties, double melted cheddar, chilled greens, and buttered brioche."
+            >Select</button>
+          </div>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-info">
+            <span class="menu-item-name">Crust &amp; Rosemary Fries</span>
+            <span class="menu-item-desc">The Signature Crust paired with skin-on sea-salt rosemary fries and charred scallion dip.</span>
+          </div>
+          <div class="menu-item-action">
+            <span class="menu-item-price">$19</span>
+            <button
+              type="button"
+              class="btn-pill btn-pill-dark btn-sm"
+              data-select-item="Crust &amp; Rosemary Fries"
+              data-item-price="19"
+              data-item-summary="The Signature Crust paired with skin-on sea-salt rosemary fries and charred scallion dip."
+            >Select</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </dialog>
+
+  <!-- Native Locations Modal -->
+  <dialog id="locations-dialog" class="editorial-dialog" closedby="any" aria-labelledby="locations-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="locations-dialog-title" class="dialog-title">Kitchens &amp; Hours</h2>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Close locations dialog">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <p class="dialog-summary">
+        Walk-in counter service and fresh pickup daily from 11:00 AM to 10:00 PM.
+      </p>
+      <ul class="menu-list" role="list">
+        <li class="menu-item">
+          <div class="menu-item-info">
+            <span class="menu-item-name">SoHo Counter</span>
+            <span class="menu-item-desc">118 Crosby St, New York, NY &middot; Daily 11 AM to 10 PM</span>
+          </div>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-info">
+            <span class="menu-item-name">Mission Kitchen</span>
+            <span class="menu-item-desc">742 Valencia St, San Francisco, CA &middot; Daily 11 AM to 10 PM</span>
+          </div>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-info">
+            <span class="menu-item-name">Arts District</span>
+            <span class="menu-item-desc">814 Traction Ave, Los Angeles, CA &middot; Daily 11 AM to 11 PM</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </dialog>
+
+  <!-- Native Order / Build Yours Modal -->
+  <dialog id="order-dialog" class="editorial-dialog" closedby="any" aria-labelledby="order-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="order-dialog-title" class="dialog-title">The Signature Crust</h2>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Close order dialog">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div id="order-form-view">
+        <p class="dialog-summary" id="order-item-summary">
+          Single 195&deg;C seared veggie patty, aged cheddar, cold-snap greens, and toasted sesame brioche.
+        </p>
+
+        <form id="order-form" class="order-form" novalidate>
+          <fieldset class="option-fieldset">
+            <legend class="option-legend">Choose your base</legend>
+            <div class="option-grid">
+              <label class="option-card" for="bun-brioche">
+                <input type="radio" id="bun-brioche" name="bun" value="Sesame Brioche" data-delta="0" checked>
+                <span class="option-header">
+                  <span class="option-name">Sesame Brioche</span>
+                  <span class="option-radio-dot" aria-hidden="true"></span>
+                </span>
+                <span class="option-price">Included</span>
+              </label>
+              <label class="option-card" for="bun-gf">
+                <input type="radio" id="bun-gf" name="bun" value="Gluten-Free Brioche" data-delta="2">
+                <span class="option-header">
+                  <span class="option-name">Gluten-Free Brioche</span>
+                  <span class="option-radio-dot" aria-hidden="true"></span>
+                </span>
+                <span class="option-price">+$2</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="quantity-row">
+            <span class="field-label" id="qty-label">Quantity</span>
+            <div class="stepper" role="group" aria-labelledby="qty-label">
+              <button type="button" class="stepper-btn" id="qty-dec" aria-label="Decrease quantity" aria-disabled="true">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.5 8H12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                </svg>
+              </button>
+              <output id="qty-value" class="stepper-value" aria-live="polite">1</output>
+              <button type="button" class="stepper-btn" id="qty-inc" aria-label="Increase quantity" aria-disabled="false">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="customer-name">Pickup name</label>
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              minlength="2"
+              aria-describedby="name-error"
+              placeholder="Alex Morgan"
+            >
+            <p id="name-error" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="customer-email">Receipt email</label>
+            <input
+              id="customer-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              aria-describedby="email-error"
+              placeholder="alex@example.com"
+            >
+            <p id="email-error" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="dialog-footer">
+            <div class="total-line">
+              <span class="total-caption">Total</span>
+              <strong id="order-total" class="total-amount">$14.00</strong>
+            </div>
+            <button type="submit" class="btn-pill btn-pill-dark cta-submit" id="order-submit">
+              Place order
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div id="order-confirmation" class="order-confirmation" hidden>
+        <p class="confirm-status" role="status" aria-live="polite" id="confirm-message" tabindex="-1"></p>
+        <p class="confirm-details" id="confirm-details"></p>
+        <button type="button" class="btn-pill btn-pill-dark cta-submit" id="confirm-done" aria-describedby="confirm-message confirm-details">
+          Done
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
